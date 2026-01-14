@@ -1,0 +1,38 @@
+<div class="row">
+    <div class="col-2">
+        <ul>
+            @for (item of city; track $index)
+            {
+            <li>{{item}}</li>
+            }
+        </ul>
+    </div>
+    <div class="col-5">
+        @for (item of city; track $index)
+        {
+        <button class="btn btn-outline-info mx-2">{{item}}</button>
+        }
+    </div>
+    <div class="col-5">
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Sr No.</th>
+                    <th>Name</th>
+                    <th>City</th>
+                    <th>Contact</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (emp of employeeArray; track $index) {
+                <tr>
+                    <td>{{$index+1}}</td>
+                    <td>{{emp.name}}</td>
+                    <td>{{emp.city}}</td>
+                    <td>{{emp.contactNo}}</td>
+                </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
